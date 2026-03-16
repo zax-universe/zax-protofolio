@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ambadev Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-bracket">&lt;</span>zax<span class="logo-bracket">/&gt;</span>
+    </div>
+    <nav class="sidebar-nav">
+      <a href="#home"     class="nav-link active" data-section="home">
+        <i class="fa-solid fa-house"></i><span>Home</span>
+      </a>
+      <a href="#about"    class="nav-link" data-section="about">
+        <i class="fa-solid fa-user"></i><span>About</span>
+      </a>
+      <a href="#skills"   class="nav-link" data-section="skills">
+        <i class="fa-solid fa-code"></i><span>Skills</span>
+      </a>
+      <a href="#projects" class="nav-link" data-section="projects">
+        <i class="fa-solid fa-diagram-project"></i><span>Projects</span>
+      </a>
+      <a href="#contact"  class="nav-link" data-section="contact">
+        <i class="fa-solid fa-paper-plane"></i><span>Contact</span>
+      </a>
+    </nav>
+    <div class="sidebar-socials">
+      <a href="https://github.com"    target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://t.me"          target="_blank" title="Telegram"><i class="fa-brands fa-telegram"></i></a>
+      <a href="https://linkedin.com"  target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://wa.me"         target="_blank" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+    <div class="sidebar-status">
+      <span class="status-dot"></span> Available for work
+    </div>
+  </aside>
+
+  <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="overlay" id="overlay"></div>
+
+  <main class="main-content" id="main">
+
+    <section class="section" id="home">
+      <div class="hero-inner">
+        <div class="hero-badge reveal"><i class="fa-solid fa-terminal"></i>&nbsp;<span class="typed-text"></span></div>
+        <h1 class="hero-name reveal">
+          <span class="name-line">ambadev</span>
+          <span class="name-sub">(zax)</span>
+        </h1>
+        <p class="hero-desc reveal">
+          Crafting intelligent systems — from sleek web interfaces to autonomous bots and AI-powered applications. I turn complex ideas into elegant, working code.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> View Projects</a>
+          <a href="#contact"  class="btn btn-ghost"><i class="fa-solid fa-envelope"></i> Get in Touch</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Languages</span></div>
+          <div class="stat"><span class="stat-num" data-target="30">0</span><span class="stat-label">Projects</span></div>
+          <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Years Exp.</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <div class="orbit orbit-1"><span class="orbit-dot"></span></div>
+          <div class="orbit orbit-2"><span class="orbit-dot"></span></div>
+        </div>
+        <div class="floating-chips">
+          <span class="chip chip-1"><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span class="chip chip-2"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="chip chip-3"><i class="fa-solid fa-brain"></i> AI/ML</span>
+          <span class="chip chip-4"><i class="fa-solid fa-robot"></i> Bot Dev</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-header reveal">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass reveal">
+          <div class="about-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+          <h3>Who Am I?</h3>
+          <p>I'm <strong>ambadev</strong>, known as <strong>zax</strong> — a passionate developer obsessed with building smart, scalable digital solutions. From responsive web apps to intelligent automation bots and AI integrations.</p>
+        </div>
+        <div class="about-card glass reveal">
+          <div class="about-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>What I Do</h3>
+          <p>Specializing in <strong>Web Development</strong>, <strong>Bot Creation</strong>, and <strong>AI Integration</strong>. I architect systems that are not just functional — they're intelligent, efficient, and future-proof.</p>
+        </div>
+        <div class="about-card glass reveal">
+          <div class="about-icon"><i class="fa-solid fa-fire"></i></div>
+          <h3>My Drive</h3>
+          <p>Powered by curiosity and a love for problem-solving. I believe the best code is not just written — it's <em>crafted</em>. Clean, documented, and built to last.</p>
+        </div>
+        <div class="about-card glass reveal">
+          <div class="about-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Always Learning</h3>
+          <p>Constantly diving deep into new frameworks, AI models, and tools. If there's a smarter way to build something, I'll find it — and implement it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-header reveal">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Skills & Stack</h2>
+      </div>
+
+      <div class="skills-tabs reveal">
+        <button class="tab-btn active" data-tab="languages">Languages</button>
+        <button class="tab-btn" data-tab="domains">Domains</button>
+        <button class="tab-btn" data-tab="tools">Tools</button>
+      </div>
+
+      <div class="tab-content active" id="tab-languages">
+        <div class="lang-grid">
+          <div class="lang-card glass reveal"><div class="lang-icon js"><i class="fa-brands fa-js"></i></div><span>JavaScript</span><div class="lang-bar"><div class="lang-fill" style="--w:92%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon py"><i class="fa-brands fa-python"></i></div><span>Python</span><div class="lang-bar"><div class="lang-fill" style="--w:88%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon java"><i class="fa-brands fa-java"></i></div><span>Java</span><div class="lang-bar"><div class="lang-fill" style="--w:75%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon cpp"><i class="fa-solid fa-copyright"></i></div><span>C++</span><div class="lang-bar"><div class="lang-fill" style="--w:70%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon cs"><i class="fa-solid fa-hashtag"></i></div><span>C#</span><div class="lang-bar"><div class="lang-fill" style="--w:68%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon c"><i class="fa-solid fa-c"></i></div><span>C</span><div class="lang-bar"><div class="lang-fill" style="--w:65%"></div></div></div>
+          <div class="lang-card glass reveal"><div class="lang-icon go"><i class="fa-solid fa-g"></i></div><span>Golang</span><div class="lang-bar"><div class="lang-fill" style="--w:72%"></div></div></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-domains">
+        <div class="domain-grid">
+          <div class="domain-card glass reveal">
+            <i class="fa-solid fa-globe"></i>
+            <h4>Web Development</h4>
+            <p>Full-stack web apps — React frontends, Node/Go backends, REST & GraphQL APIs.</p>
+          </div>
+          <div class="domain-card glass reveal">
+            <i class="fa-solid fa-robot"></i>
+            <h4>Bot Development</h4>
+            <p>Telegram, Discord & WhatsApp bots with AI integration and advanced command systems.</p>
+          </div>
+          <div class="domain-card glass reveal">
+            <i class="fa-solid fa-brain"></i>
+            <h4>AI & ML Integration</h4>
+            <p>GPT, Claude, and custom model APIs wired into real-world products and workflows.</p>
+          </div>
+          <div class="domain-card glass reveal">
+            <i class="fa-solid fa-bolt"></i>
+            <h4>Automation</h4>
+            <p>Cross-platform scripts for web scraping, task scheduling, and CI/CD pipelines.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-tools">
+        <div class="tools-grid">
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-node-js"></i> Node.js</span>
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-react"></i> React</span>
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-docker"></i> Docker</span>
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-database"></i> MongoDB</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-cloud"></i> Cloudflare</span>
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-linux"></i> Linux</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-fire-flame-curved"></i> Firebase</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-bolt"></i> FastAPI</span>
+          <span class="tool-pill glass reveal"><i class="fa-brands fa-python"></i> Flask</span>
+          <span class="tool-pill glass reveal"><i class="fa-solid fa-brain"></i> OpenAI API</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-header reveal">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-robot"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>AI Telegram Bot</h3>
+          <p>Multi-functional Telegram bot with GPT integration, media handling, inline queries, and admin panel. Built with Python & aiogram.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Telegram</span><span>OpenAI</span>
+          </div>
+        </div>
+        <div class="project-card glass reveal featured">
+          <div class="project-badge">Featured</div>
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Web Dashboard Platform</h3>
+          <p>Full-stack real-time dashboard for managing bots, monitoring API usage, and user analytics. React + Node.js + WebSocket.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>React</span><span>Node.js</span>
+          </div>
+        </div>
+        <div class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-brain"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>AI Chat Engine</h3>
+          <p>Custom AI chat system with context memory, multi-model support, and streaming responses. REST API with Go backend.</p>
+          <div class="project-tags">
+            <span>Golang</span><span>AI</span><span>API</span>
+          </div>
+        </div>
+        <div class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-brands fa-discord"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Discord Moderation Bot</h3>
+          <p>Advanced Discord bot with auto-moderation, custom commands, music player, and log system. JavaScript + Discord.js.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>Discord</span><span>Bot</span>
+          </div>
+        </div>
+        <div class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-microchip"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Automation Toolkit</h3>
+          <p>Cross-platform automation scripts for web scraping, file processing, and task scheduling. Python + C++ performance core.</p>
+          <div class="project-tags">
+            <span>Python</span><span>C++</span><span>Automation</span>
+          </div>
+        </div>
+        <div class="project-card glass reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>WhatsApp Business Bot</h3>
+          <p>Smart WhatsApp bot for customer service automation, order tracking, and FAQ handling. Node.js + Baileys library.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>WhatsApp</span><span>Node.js</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-header reveal">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+      <p class="contact-intro reveal">Have a project in mind or just want to say hi? Hit me up on any platform below. I'm always open to interesting collabs!</p>
+      <div class="contact-grid">
+        <a href="https://github.com" target="_blank" class="contact-card glass reveal">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+          <small>@zax-universe</small>
+        </a>
+        <a href="https://t.me" target="_blank" class="contact-card glass reveal">
+          <i class="fa-brands fa-telegram"></i>
+          <span>Telegram</span>
+          <small>@zaxsql</small>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="contact-card glass reveal">
+          <i class="fa-brands fa-linkedin-in"></i>
+          <span>LinkedIn</span>
+          <small>amba-dev</small>
+        </a>
+        <a href="https://wa.me" target="_blank" class="contact-card glass reveal">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+          <small>Channel</small>
+        </a>
+        <a href="https://t.me" target="_blank" class="contact-card glass reveal">
+          <i class="fa-brands fa-telegram"></i>
+          <span>TG Channel</span>
+          <small>@universql</small>
+        </a>
+        <a href="mailto:zax@ambadev.dev" class="contact-card glass reveal">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Email</span>
+          <small>zax@ambadev.dev</small>
+        </a>
+      </div>
+    </section>
+
+    <footer class="footer reveal">
+      <p>Crafted with <i class="fa-solid fa-heart"></i> by <strong>ambadev</strong></p>
+      <p class="footer-sub">© <span id="year"></span> — All rights reserved</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
